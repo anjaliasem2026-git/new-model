@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Registration</h2>
+
+    <form method="POST" action="/">
+
+        <div class="input-box">
+            <input type="text" name="name" required>
+            <label>Name</label>
+        </div>
+
+        <div class="input-box">
+            <input type="email" name="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-box">
+            <input type="number" name="age">
+            <label>Age</label>
+        </div>
+
+        <div class="gender">
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+
+        <div class="input-box">
+            <select name="course">
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>BSc</option>
+                <option>BCom</option>
+            </select>
+        </div>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>

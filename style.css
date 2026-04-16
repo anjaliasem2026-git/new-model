@@ -1,0 +1,95 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Card */
+.container {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Input wrapper */
+.input-box {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-box input,
+.input-box select {
+    width: 100%;
+    padding: 12px 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Floating label */
+.input-box label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: gray;
+    font-size: 14px;
+    transition: 0.3s;
+    background: white;
+    padding: 0 5px;
+}
+
+/* Move label when typing */
+.input-box input:focus + label,
+.input-box input:not(:placeholder-shown) + label {
+    top: -8px;
+    font-size: 12px;
+    color: #667eea;
+}
+
+/* Fix for empty placeholder */
+input::placeholder {
+    color: transparent;
+}
+
+/* Gender section */
+.gender {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.gender label {
+    font-weight: bold;
+}
+
+.gender input {
+    margin-right: 5px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Hover */
+button:hover {
+    transform: scale(1.05);
+}
